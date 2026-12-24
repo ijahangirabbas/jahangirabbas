@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { SITE_CONTAINER } from "@/lib/layout";
 import { Terminal, Home } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function NotFound() {
   return (
-    <div className="mx-auto md:max-w-3xl">
+    <div className={SITE_CONTAINER}>
       <div className="screen-line-top screen-line-bottom flex flex-col items-center justify-center border-x border-line px-4 py-16 text-center">
         <div className="mb-4 flex size-12 items-center justify-center border border-line bg-muted/40 text-foreground">
           <Terminal className="size-6" />

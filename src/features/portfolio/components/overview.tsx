@@ -45,7 +45,7 @@ export function Overview() {
         {MINDSET_ITEMS.map((item) => (
           <div
             key={item.title}
-            className="screen-line-top border-line p-4 sm:odd:border-r"
+            className="screen-line-top border-line p-5 sm:odd:border-r"
           >
             <div className="flex items-center gap-2 text-xs font-semibold text-foreground">
               <item.icon className="size-4 text-primary" />

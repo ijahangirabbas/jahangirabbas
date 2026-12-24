@@ -7,6 +7,7 @@ import {
   PanelTitle,
 } from "@/components/panel";
 import { POETIC_VERSES } from "@/features/portfolio/data/verses";
+import { SITE_CONTAINER } from "@/lib/layout";
 import { pageMetadata } from "@/lib/site";
 import { Feather } from "lucide-react";
 
@@ -19,7 +20,7 @@ export const metadata = pageMetadata({
 
 export default function VersesPage() {
   return (
-    <div className="mx-auto md:max-w-3xl">
+    <div className={SITE_CONTAINER}>
       <div className="screen-line-bottom border-x border-line px-4 py-6">
         <div className="flex items-center gap-2 text-muted-foreground font-mono text-xs uppercase tracking-wider mb-1">
           <Feather className="size-4" />
