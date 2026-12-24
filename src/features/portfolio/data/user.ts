@@ -6,6 +6,7 @@ export const USER = {
   address: "Lahore, Pakistan",
   timeZone: "Asia/Karachi",
   email: "hello@thejeemlabs.com",
+  education: "BS IT · PUCIT",
   roles: [
     "AI Engineer",
     "Full-Stack Developer",

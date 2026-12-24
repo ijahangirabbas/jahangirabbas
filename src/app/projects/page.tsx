@@ -15,7 +15,7 @@ import { ArrowUpRight, ExternalLink, Github, Lock } from "lucide-react";
 export const metadata = pageMetadata({
   title: "Projects",
   description:
-    "Case studies of Jahangir Abbas projects, including Chaibook LLM, Equilibrium AI, RAG Subtitle Search, Persona AI, and freelance client platforms.",
+    "Case studies of Jahangir Abbas projects, including ChaiBook LLM, Equilibrium AI, RAG Subtitle Search, Persona AI, and freelance client platforms.",
   path: "/projects",
 });
 
@@ -38,8 +38,8 @@ export default function ProjectsPage() {
             className={index === 0 ? undefined : "screen-line-top-none"}
           >
             <PanelHeader>
-              <PanelTitle className="text-xl">{project.title}</PanelTitle>
-              <PanelDescription className="py-2 text-sm">{project.subtitle}</PanelDescription>
+              <PanelTitle className="text-xl sm:text-xl">{project.title}</PanelTitle>
+              <PanelDescription className="py-2 text-sm font-sans">{project.subtitle}</PanelDescription>
             </PanelHeader>
             <PanelContent className="flex flex-col gap-3">
               <p className="max-w-3xl text-xs text-muted-foreground leading-relaxed">{project.description}</p>

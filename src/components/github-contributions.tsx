@@ -108,10 +108,15 @@ export function GitHubContributions() {
             </div>
           )}
 
-          <div className="overflow-x-auto overscroll-x-contain pb-2 [-webkit-overflow-scrolling:touch]">
-            <div className="flex w-max gap-[3px] sm:gap-1">
+          <div className="w-full overflow-x-auto overscroll-x-contain pb-2 sm:overflow-x-visible [-webkit-overflow-scrolling:touch]">
+            <div
+              className="grid w-max gap-[3px] sm:w-full sm:gap-1"
+              style={{
+                gridTemplateColumns: `repeat(${weeksData.length}, minmax(0, 1fr))`,
+              }}
+            >
               {weeksData.map((week, wIdx) => (
-                <div key={wIdx} className="flex flex-col gap-[3px] sm:gap-1">
+                <div key={wIdx} className="grid grid-rows-7 gap-[3px] sm:gap-1">
                   {week.map((level, dIdx) => {
                     let bgClass = "bg-muted/40 border-line/40";
                     if (level === 1) bgClass = "bg-emerald-950/60 border-emerald-800/40";
@@ -122,7 +127,7 @@ export function GitHubContributions() {
                     return (
                       <div
                         key={dIdx}
-                        className={`size-2 rounded-[2px] border sm:size-2.5 ${bgClass} transition-all hover:scale-125`}
+                        className={`aspect-square w-2 rounded-[2px] border sm:w-full ${bgClass} transition-all hover:scale-110`}
                         title={`Level ${level} activity`}
                       />
                     );

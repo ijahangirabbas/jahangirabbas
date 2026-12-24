@@ -148,7 +148,7 @@ function ExperiencePositionCard({
       {expanded && (
         <div className="mt-3 pl-8.5 space-y-3">
           {/* Bullet Points */}
-          <ul className="space-y-2 text-xs text-foreground/90 leading-relaxed">
+          <ul className="space-y-2 text-sm leading-relaxed text-foreground/90">
             {position.descriptionBulletPoints.map((bullet, idx) => (
               <li key={idx} className="flex items-start gap-2.5">
                 <span className="size-1 rounded-full bg-muted-foreground/60 mt-1.5 shrink-0" />

@@ -39,13 +39,13 @@ export default function BlogPage() {
         {BLOG_POSTS.map((post) => (
           <Panel key={post.slug} className="screen-line-top-none first:screen-line-top">
             <PanelHeader>
-              <PanelTitle className="text-xl">{post.title}</PanelTitle>
+              <PanelTitle className="text-xl sm:text-xl">{post.title}</PanelTitle>
               <PanelDescription className="py-2 text-sm">
                 {post.category} • {post.date}
               </PanelDescription>
             </PanelHeader>
             <PanelContent className="flex flex-col gap-3">
-              <p className="text-xs font-mono text-muted-foreground font-medium">{post.subtitle}</p>
+              <p className="text-xs font-medium text-muted-foreground">{post.subtitle}</p>
               <p className="max-w-3xl text-xs text-muted-foreground leading-relaxed">{post.excerpt}</p>
 
               <div className="flex items-center justify-between border-t border-line pt-3 text-xs">

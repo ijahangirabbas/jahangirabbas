@@ -4,6 +4,7 @@ import { USER } from "@/features/portfolio/data/user";
 import {
   BriefcaseBusiness,
   CodeXml,
+  GraduationCap,
   Lightbulb,
   Mail,
   MapPin,
@@ -19,7 +20,7 @@ export function Summary() {
         {USER.jobs.map((job) => (
           <IntroRow
             key={`${job.title}-${job.company}`}
-            className="sm:col-span-2"
+            className="order-1"
             icon={getJobIcon(job.title)}
           >
             {job.title} <span aria-label="at">@</span>{" "}
@@ -35,7 +36,13 @@ export function Summary() {
           </IntroRow>
         ))}
 
-        <IntroRow icon={<MapPin className="size-4" />}>
+        <IntroRow className="order-3 sm:order-2" icon={<Mail className="size-4" />}>
+          <a href={`mailto:${USER.email}`} className="link-underline">
+            {USER.email}
+          </a>
+        </IntroRow>
+
+        <IntroRow className="order-2 sm:order-3" icon={<MapPin className="size-4" />}>
           <a
             href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(USER.address)}`}
             target="_blank"
@@ -46,10 +53,8 @@ export function Summary() {
           </a>
         </IntroRow>
 
-        <IntroRow icon={<Mail className="size-4" />}>
-          <a href={`mailto:${USER.email}`} className="link-underline">
-            {USER.email}
-          </a>
+        <IntroRow className="order-4" icon={<GraduationCap className="size-4" />}>
+          {USER.education}
         </IntroRow>
 
         <div
@@ -71,7 +76,7 @@ function IntroRow({
   children: React.ReactNode;
 }) {
   return (
-    <div className={cn("flex items-center gap-4 font-mono text-sm", className)}>
+    <div className={cn("flex items-center gap-4 text-sm", className)}>
       <div className="flex size-6 shrink-0 items-center justify-center rounded-md border border-muted-foreground/15 bg-muted ring-1 ring-border/50 ring-offset-1 ring-offset-background dark:ring-line [&_svg]:text-muted-foreground">
         {icon}
       </div>

@@ -93,21 +93,20 @@ export function RAGPipelineVisualizer() {
   return (
     <div className="flex flex-col gap-4">
       {/* Pipeline Stepper Buttons */}
-      <div className="flex items-center gap-1.5 overflow-x-auto pb-2 scrollbar-none">
+      <div className="flex items-center gap-1.5 overflow-x-auto pb-2 scrollbar-none md:grid md:grid-cols-7 md:overflow-visible md:pb-0">
         {RAG_PIPELINE_STEPS.map((step, idx) => (
           <button
             key={step.step}
             onClick={() => setActiveStep(idx)}
             className={cn(
-              "flex shrink-0 items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-mono transition-all",
+              "flex shrink-0 items-center justify-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-mono transition-all md:min-w-0 md:shrink md:px-2",
               activeStep === idx
                 ? "border-primary bg-primary text-primary-foreground font-semibold shadow-xs"
                 : "border-line bg-muted/30 text-muted-foreground hover:bg-accent hover:text-foreground"
             )}
           >
             <span>0{step.step}</span>
-            <span className="sm:hidden">{step.shortTitle}</span>
-            <span className="hidden sm:inline">{step.title}</span>
+            <span className="truncate">{step.tabLabel}</span>
           </button>
         ))}
       </div>

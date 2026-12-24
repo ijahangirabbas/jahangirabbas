@@ -22,7 +22,7 @@ export type Project = {
 export const PROJECTS: Project[] = [
   {
     id: "chaibook-llm",
-    title: "Chaibook LLM",
+    title: "ChaiBook LLM",
     subtitle: "NotebookLM-Inspired Document Intelligence & RAG Platform",
     description: "Flagship AI application enabling users to upload PDFs, text documents, URLs, and YouTube videos for deep conversational context retrieval, source citations, and right-sidebar evidence verification.",
     featured: true,

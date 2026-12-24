@@ -67,7 +67,7 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
           </h1>
           <span className="font-mono text-xs text-muted-foreground">{project.category}</span>
         </div>
-        <p className="mt-1 text-sm font-medium text-muted-foreground font-mono">{project.subtitle}</p>
+        <p className="mt-1 text-sm font-medium text-muted-foreground">{project.subtitle}</p>
         <p className="mt-2 max-w-2xl text-sm text-muted-foreground leading-relaxed">{project.description}</p>
       </div>
 

@@ -71,7 +71,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         <h1 className="mt-3 font-heading text-3xl font-medium tracking-tight text-foreground">
           {post.title}
         </h1>
-        <p className="mt-1 text-sm font-medium text-muted-foreground font-mono">{post.subtitle}</p>
+        <p className="mt-1 text-sm font-medium text-muted-foreground">{post.subtitle}</p>
       </div>
 
       <article className="screen-line-bottom border-x border-line px-4 py-6">
