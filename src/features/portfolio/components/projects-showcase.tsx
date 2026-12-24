@@ -31,11 +31,11 @@ export function ProjectsShowcase() {
         </PanelDescription>
       </PanelHeader>
 
-      <PanelContent className="grid gap-0 p-0">
+      <PanelContent className="grid gap-0 p-0 md:grid-cols-2">
         {PROJECTS.filter((p) => p.featured).map((project) => (
           <div
             key={project.id}
-            className="group screen-line-top border-line p-4"
+            className="group screen-line-top min-w-0 border-line p-4 md:odd:border-r"
           >
             <div className="flex flex-wrap items-center justify-between gap-2">
               <h3 className="text-base font-semibold tracking-tight text-foreground">
@@ -49,7 +49,7 @@ export function ProjectsShowcase() {
             <p className="mt-1 text-xs font-medium text-muted-foreground font-mono">
               {project.subtitle}
             </p>
-            <p className="mt-2 text-xs text-muted-foreground leading-relaxed">
+            <p className="mt-2 max-w-2xl text-xs text-muted-foreground leading-relaxed">
               {project.description}
             </p>
 
