@@ -1,6 +1,5 @@
 import React from "react";
 import { USER } from "@/features/portfolio/data/user";
-import { SITE_CONTAINER } from "@/lib/layout";
 import { cn } from "@/lib/utils";
 import { FileText, Github, Linkedin, Twitter } from "lucide-react";
 
@@ -11,7 +10,7 @@ export function SiteFooter() {
 
   return (
     <footer className="max-w-screen overflow-x-clip px-2">
-      <div className={cn(SITE_CONTAINER, "border-x border-line")}>
+      <div className="mx-auto border-x border-line md:max-w-3xl">
         <div className="screen-line-top screen-line-bottom">
           <div className="stripe-divider h-12" />
         </div>
