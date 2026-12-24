@@ -1,17 +1,12 @@
-"use client";
-
-import React, { useEffect, useState } from "react";
+import React from "react";
 import { Panel, PanelContent } from "@/components/panel";
 import { USER } from "@/features/portfolio/data/user";
 import {
   BriefcaseBusiness,
   CodeXml,
-  Globe,
   Lightbulb,
-  Link as LinkIcon,
   Mail,
   MapPin,
-  UserRound,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -51,26 +46,11 @@ export function Summary() {
           </a>
         </IntroRow>
 
-        <LocalTimeRow timeZone={USER.timeZone} />
-
         <IntroRow icon={<Mail className="size-4" />}>
           <a href={`mailto:${USER.email}`} className="link-underline">
             {USER.email}
           </a>
         </IntroRow>
-
-        <IntroRow icon={<LinkIcon className="size-4" />}>
-          <a
-            href={USER.website}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="link-underline"
-          >
-            {USER.website.replace(/^https?:\/\//, "")}
-          </a>
-        </IntroRow>
-
-        <IntroRow icon={<UserRound className="size-4" />}>{USER.pronouns}</IntroRow>
 
         <div
           className="pointer-events-none absolute inset-y-0 left-1/2 hidden w-px -translate-x-1/2 bg-[linear-gradient(to_bottom,var(--line)_4px,transparent_2px)] bg-size-[1px_6px] bg-repeat-y sm:block"
@@ -97,28 +77,6 @@ function IntroRow({
       </div>
       <p className="text-balance text-foreground">{children}</p>
     </div>
-  );
-}
-
-function LocalTimeRow({ timeZone }: { timeZone: string }) {
-  const [now, setNow] = useState(() => new Date());
-
-  useEffect(() => {
-    const id = setInterval(() => setNow(new Date()), 30_000);
-    return () => clearInterval(id);
-  }, []);
-
-  const time = new Intl.DateTimeFormat("en-GB", {
-    timeZone,
-    hour: "2-digit",
-    minute: "2-digit",
-    hour12: false,
-  }).format(now);
-
-  return (
-    <IntroRow icon={<Globe className="size-4" />}>
-      {time} ({timeZone.replace(/_/g, " ")})
-    </IntroRow>
   );
 }
 

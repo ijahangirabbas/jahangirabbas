@@ -13,7 +13,7 @@ import { ArrowUpRight, ExternalLink, Github, Lock } from "lucide-react";
 
 export function ProjectsShowcase() {
   return (
-    <Panel>
+    <Panel id="projects">
       <PanelHeader>
         <div className="flex flex-wrap items-start justify-between gap-3">
           <PanelTitle>Featured Projects & AI Systems</PanelTitle>

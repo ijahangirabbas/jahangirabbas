@@ -1,4 +1,4 @@
-import React, { Suspense } from "react";
+import React from "react";
 import { ProfileHeader } from "@/features/portfolio/components/profile-header";
 import { SocialLinks } from "@/features/portfolio/components/social-links";
 import { Summary } from "@/features/portfolio/components/summary";
@@ -9,11 +9,6 @@ import { TechStackShowcase } from "@/features/portfolio/components/tech-stack-sh
 import { ExperiencesShowcase } from "@/features/portfolio/components/experiences-showcase";
 import { EducationShowcase } from "@/features/portfolio/components/education-showcase";
 import { CertificationsShowcase } from "@/features/portfolio/components/certifications-showcase";
-import {
-  InsightsShowcase,
-  InsightsSkeleton,
-} from "@/features/portfolio/components/insights-showcase";
-// import { JeemLabsCard } from "@/features/portfolio/components/jeem-labs-card";
 import { GitHubContributions } from "@/components/github-contributions";
 import { SectionSeparator } from "@/components/panel";
 import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, pageMetadata } from "@/lib/site";
@@ -32,11 +27,11 @@ export default function HomePage() {
         <ProfileHeader />
         <Summary />
         <SocialLinks />
-        <GitHubContributions />
+        <ProjectsShowcase />
         <SectionSeparator />
 
-        {/* <JeemLabsCard />
-        <SectionSeparator /> */}
+        <GitHubContributions />
+        <SectionSeparator />
 
         <Overview />
         <SectionSeparator />
@@ -50,18 +45,10 @@ export default function HomePage() {
         <EducationShowcase />
         <SectionSeparator />
 
-        <ProjectsShowcase />
-        <SectionSeparator />
-
         <AIArchitectureShowcase />
         <SectionSeparator />
 
         <CertificationsShowcase />
-        <SectionSeparator />
-
-        <Suspense fallback={<InsightsSkeleton />}>
-          <InsightsShowcase />
-        </Suspense>
       </div>
     </div>
   );

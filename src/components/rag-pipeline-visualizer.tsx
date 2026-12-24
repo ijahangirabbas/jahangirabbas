@@ -106,7 +106,8 @@ export function RAGPipelineVisualizer() {
             )}
           >
             <span>0{step.step}</span>
-            <span className="truncate max-w-[120px]">{step.title}</span>
+            <span className="sm:hidden">{step.shortTitle}</span>
+            <span className="hidden sm:inline">{step.title}</span>
           </button>
         ))}
       </div>

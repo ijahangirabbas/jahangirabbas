@@ -1,14 +1,9 @@
 import React from "react";
 import { USER } from "@/features/portfolio/data/user";
 import { Panel, PanelContent } from "@/components/panel";
-import { Briefcase, Github, Globe, Linkedin, Mail, Twitter } from "lucide-react";
+import { Briefcase, Github, Linkedin, Mail, Twitter } from "lucide-react";
 
 const SOCIALS = [
-  {
-    name: "Jeem Labs",
-    href: USER.company.website,
-    icon: Globe,
-  },
   {
     name: "GitHub",
     href: USER.github,
