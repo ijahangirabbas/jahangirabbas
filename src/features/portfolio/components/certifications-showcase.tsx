@@ -26,12 +26,9 @@ export function CertificationsShowcase() {
         </PanelTitle>
       </PanelHeader>
 
-      <ul className="grid md:grid-cols-2">
-        {visible.map((item, index) => (
-          <li
-            key={item.id}
-            className={`screen-line-top border-line ${index % 2 === 0 ? "md:border-r" : ""}`}
-          >
+      <ul>
+        {visible.map((item) => (
+          <li key={item.id} className="screen-line-top border-line">
             <CertificationRow item={item} />
           </li>
         ))}

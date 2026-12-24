@@ -19,10 +19,7 @@ export const USER = {
       experienceId: undefined,
     },
   ],
-  bio: "Building production Generative AI, RAG systems, and scalable full-stack web applications.",
-  education: "BS IT · PUCIT",
-  focus: "Generative AI · RAG · LLMs",
-  stack: "TypeScript · Python · Qdrant",
+  bio: "I build generative AI products, RAG systems, and full-stack web apps that ship to production.",
   company: {
     name: "Independent",
     website: "https://github.com/ijahangirabbas",
@@ -36,6 +33,6 @@ export const USER = {
   freelancer: "https://www.freelancer.com/u/ijahangirabbas",
   twitter: "https://x.com/Wella_Insan",
   twitterHandle: "@Wella_Insan",
-  availability: "Available for AI & Full-Stack roles",
+  availability: "Available for Freelance & AI Advisory Projects",
   dateCreated: "2026-07-30",
 };

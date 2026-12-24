@@ -11,9 +11,9 @@ import { EDUCATION } from "@/features/portfolio/data/education";
 import { ChevronDown, GraduationCap, Infinity as InfinityIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-export function EducationShowcase({ className }: { className?: string }) {
+export function EducationShowcase() {
   return (
-    <Panel id="education" className={className}>
+    <Panel id="education">
       <PanelHeader>
         <PanelTitle>
           <a href="#education">Education</a>

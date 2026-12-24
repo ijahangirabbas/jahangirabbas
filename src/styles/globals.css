@@ -158,13 +158,6 @@
   display: none !important;
 }
 
-@media (width < 64rem) {
-  .screen-line-join-mobile.screen-line-top::before {
-    content: none !important;
-    display: none !important;
-  }
-}
-
 .screen-line-bottom-none::after {
   content: none !important;
   display: none !important;

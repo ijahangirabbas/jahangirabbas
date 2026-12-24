@@ -10,7 +10,6 @@ import { Command, Feather, Menu, X } from "lucide-react";
 import { USER } from "@/features/portfolio/data/user";
 import { JamLogoMark } from "./jam-logo-mark";
 import { cn } from "@/lib/utils";
-import { SITE_CONTAINER } from "@/lib/layout";
 
 const NAV_LINKS = [
   { href: "/projects", label: "Projects" },
@@ -59,7 +58,7 @@ export function SiteHeader({ onOpenCommandMenu }: SiteHeaderProps) {
   return (
     <header className="sticky top-0 z-50 max-w-screen bg-background px-2">
       <div className="screen-line-bottom bg-muted/40 py-1.5 text-center text-xs text-muted-foreground">
-        <div className={cn(SITE_CONTAINER, "flex items-center justify-center gap-2 border-x border-line px-4")}>
+        <div className="mx-auto flex md:max-w-3xl items-center justify-center gap-2 border-x border-line px-4">
           <Feather className="size-3 shrink-0 text-muted-foreground" />
           <span className="truncate italic font-serif text-foreground/90">
             &ldquo;{currentVerse.text}&rdquo;
@@ -71,20 +70,15 @@ export function SiteHeader({ onOpenCommandMenu }: SiteHeaderProps) {
         </div>
       </div>
 
-      <div
-        className={cn(
-          SITE_CONTAINER,
-          "screen-line-top screen-line-bottom grid h-(--header-height) grid-cols-[1fr_auto] items-center gap-2 border-x border-line px-3 sm:gap-4 md:grid-cols-[1fr_auto_1fr] md:px-4"
-        )}
-      >
-        <Link href="/" className="flex min-w-0 items-center gap-2.5 group" aria-label="Home">
+      <div className="screen-line-top screen-line-bottom mx-auto flex h-(--header-height) items-center justify-between gap-2 border-x border-line px-2 sm:gap-4 md:max-w-3xl">
+        <Link href="/" className="flex items-center gap-2.5 group" aria-label="Home">
           <JamLogoMark className="size-8 group-hover:scale-105 transition-transform" />
-          <span className="truncate text-sm font-semibold tracking-tight text-foreground transition-colors group-hover:text-primary">
+          <span className="text-sm font-semibold tracking-tight text-foreground group-hover:text-primary transition-colors">
             {USER.displayName}
           </span>
         </Link>
 
-        <nav className="hidden items-center justify-center gap-6 md:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-4 md:flex" aria-label="Primary">
           {NAV_LINKS.map((item) => {
             const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
             return (
@@ -92,7 +86,7 @@ export function SiteHeader({ onOpenCommandMenu }: SiteHeaderProps) {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "text-sm transition-colors",
+                  "text-xs transition-colors",
                   item.href === "/verses" && "font-serif italic",
                   active
                     ? "text-foreground"
@@ -105,15 +99,15 @@ export function SiteHeader({ onOpenCommandMenu }: SiteHeaderProps) {
           })}
         </nav>
 
-        <div className="flex items-center justify-end gap-2">
+        <div className="flex items-center gap-2">
           <button
             type="button"
             onClick={onOpenCommandMenu}
-            className="flex items-center gap-1.5 border border-line bg-muted/50 px-2.5 py-1 text-xs text-muted-foreground transition-all hover:border-foreground/30 hover:text-foreground"
+            className="flex items-center gap-1.5 border border-line bg-muted/50 px-2.5 py-1 text-xs text-muted-foreground hover:border-foreground/30 hover:text-foreground transition-all"
             aria-label="Open Command Menu"
           >
-            <Command className="size-3.5 sm:hidden" />
-            <span className="hidden font-mono text-[10px] sm:inline">⌘K</span>
+            <Command className="size-3.5" />
+            <span className="hidden sm:inline font-mono text-[10px]">Cmd+K</span>
           </button>
           <SoundToggle />
           <ThemeToggle />
@@ -141,7 +135,7 @@ export function SiteHeader({ onOpenCommandMenu }: SiteHeaderProps) {
           <nav
             id="mobile-nav"
             aria-label="Mobile"
-            className={cn(SITE_CONTAINER, "relative z-50 border-x border-b border-line bg-background")}
+            className="relative z-50 mx-auto border-x border-b border-line bg-background md:max-w-3xl"
           >
             <ul className="flex flex-col">
               {NAV_LINKS.map((item) => {

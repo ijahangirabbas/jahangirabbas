@@ -6,9 +6,9 @@ import { EXPERIENCES_DATA, type ExperienceItemData } from "@/features/portfolio/
 import { ChevronDown, ChevronUp, Code2, Infinity as InfinityIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-export function ExperiencesShowcase({ className }: { className?: string }) {
+export function ExperiencesShowcase() {
   return (
-    <Panel className={className}>
+    <Panel>
       <PanelHeader>
         <PanelTitle>Experience</PanelTitle>
       </PanelHeader>
@@ -39,8 +39,8 @@ function ExperienceItem({
       className="group/experience relative space-y-4 border-b border-line pb-6 last:border-none last:pb-0 scroll-mt-20"
     >
       {/* Company Header Row */}
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="flex min-w-0 items-center gap-3">
+      <div className="flex items-center justify-between gap-3">
+        <div className="flex items-center gap-3">
           {/* Company Badge Logo */}
           <div className="flex size-6 shrink-0 items-center justify-center rounded-md border border-line bg-zinc-950 text-zinc-50 font-mono font-bold text-xs dark:bg-zinc-100 dark:text-zinc-950">
             {experience.companyLogoText}
@@ -64,7 +64,7 @@ function ExperienceItem({
         </div>
 
         {/* Location & Active Status Dot */}
-        <div className="flex items-center gap-2 text-sm text-muted-foreground font-sans">
+        <div className="flex items-center gap-2 text-sm text-muted-foreground whitespace-nowrap font-sans">
           <span>{experience.location} ({experience.locationType})</span>
           {experience.isCurrentEmployer && (
             <span className="relative flex size-2.5 items-center justify-center">

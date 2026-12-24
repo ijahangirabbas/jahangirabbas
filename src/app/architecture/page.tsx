@@ -9,7 +9,6 @@ import {
 } from "@/components/panel";
 import { RAGPipelineVisualizer } from "@/components/rag-pipeline-visualizer";
 import { RAG_PIPELINE_STEPS } from "@/features/portfolio/data/architecture";
-import { SITE_CONTAINER } from "@/lib/layout";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata({
@@ -21,7 +20,7 @@ export const metadata = pageMetadata({
 
 export default function ArchitecturePage() {
   return (
-    <div className={SITE_CONTAINER}>
+    <div className="mx-auto md:max-w-3xl">
       <div className="screen-line-top screen-line-bottom border-x border-line px-4 py-6">
         <h1 className="font-heading text-3xl font-medium tracking-tight text-foreground">
           AI & System Architecture
