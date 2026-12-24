@@ -1,7 +1,7 @@
 import React from "react";
 import { USER } from "@/features/portfolio/data/user";
 import { cn } from "@/lib/utils";
-import { SITE_CONTAINER } from "@/lib/layout";
+import { SITE_CONTAINER, SITE_GUTTER } from "@/lib/layout";
 import { FileText, Github, Linkedin, Twitter } from "lucide-react";
 
 export function SiteFooter() {
@@ -10,7 +10,7 @@ export function SiteFooter() {
   const linkedinHref = USER.linkedin;
 
   return (
-    <footer className="max-w-screen overflow-x-clip px-2">
+    <footer className={cn("max-w-screen overflow-x-clip", SITE_GUTTER)}>
       <div className={cn(SITE_CONTAINER, "border-x border-line")}>
         <div className="screen-line-top screen-line-bottom">
           <div className="stripe-divider h-12" />

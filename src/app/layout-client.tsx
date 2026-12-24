@@ -8,6 +8,7 @@ import { CommandMenu } from "@/components/command-menu";
 import { Toaster } from "sonner";
 import { OpenPanelTracker } from "@/components/openpanel-tracker";
 import { fontVariables } from "@/lib/fonts";
+import { SITE_GUTTER } from "@/lib/layout";
 import "@/styles/globals.css";
 
 export function RootLayoutClient({
@@ -39,7 +40,7 @@ export function RootLayoutClient({
           <div className="group/layout relative flex min-h-screen flex-col overflow-x-clip">
             <SiteHeader onOpenCommandMenu={() => setCommandMenuOpen(true)} />
 
-            <main className="w-full max-w-screen flex-1 overflow-x-clip px-2">
+            <main className={`w-full max-w-screen flex-1 overflow-x-clip ${SITE_GUTTER}`}>
               {children}
             </main>
 
