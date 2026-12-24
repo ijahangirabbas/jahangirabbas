@@ -10,7 +10,7 @@ import { Command, Feather, Menu, X } from "lucide-react";
 import { USER } from "@/features/portfolio/data/user";
 import { JamLogoMark } from "./jam-logo-mark";
 import { cn } from "@/lib/utils";
-import { SITE_CONTAINER } from "@/lib/layout";
+import { SITE_CONTAINER, SITE_GUTTER } from "@/lib/layout";
 
 const NAV_LINKS = [
   { href: "/projects", label: "Projects" },
@@ -57,7 +57,7 @@ export function SiteHeader({ onOpenCommandMenu }: SiteHeaderProps) {
   const currentVerse = HEADER_VERSES[verseIndex];
 
   return (
-    <header className="sticky top-0 z-50 max-w-screen bg-background px-2">
+    <header className={cn("sticky top-0 z-50 max-w-screen bg-background", SITE_GUTTER)}>
       <div className="screen-line-bottom bg-muted/40 py-1.5 text-center text-xs text-muted-foreground">
         <div className={cn(SITE_CONTAINER, "flex items-center justify-center gap-2 border-x border-line px-4")}>
           <Feather className="size-3 shrink-0 text-muted-foreground" />
