@@ -8,6 +8,7 @@ import {
   PanelTitle,
 } from "@/components/panel";
 import { USER } from "@/features/portfolio/data/user";
+import { SITE_CONTAINER } from "@/lib/layout";
 import { CheckCircle2, Send } from "lucide-react";
 import { toast } from "sonner";
 
@@ -21,7 +22,7 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="mx-auto md:max-w-3xl">
+    <div className={SITE_CONTAINER}>
       <div className="screen-line-bottom border-x border-line px-4 py-6">
         <h1 className="font-heading text-3xl font-medium tracking-tight text-foreground">
           Contact & Freelance Intake

@@ -37,6 +37,10 @@ export function CommandMenu({ open, onOpenChange }: CommandMenuProps) {
         e.preventDefault();
         onOpenChange(!open);
       }
+      if (e.key === "Escape" && open) {
+        e.preventDefault();
+        onOpenChange(false);
+      }
     };
     document.addEventListener("keydown", down);
     return () => document.removeEventListener("keydown", down);
@@ -61,6 +65,7 @@ export function CommandMenu({ open, onOpenChange }: CommandMenuProps) {
           <div className="flex items-center border-b border-line px-3 py-2">
             <Search className="mr-2 size-4 shrink-0 text-muted-foreground" />
             <Command.Input
+              autoFocus
               placeholder="Type a command or search projects..."
               className="w-full bg-transparent text-sm text-foreground outline-none placeholder:text-muted-foreground"
             />

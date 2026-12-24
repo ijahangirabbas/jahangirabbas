@@ -10,6 +10,7 @@ import {
   SectionSeparator,
 } from "@/components/panel";
 import { PROJECTS } from "@/features/portfolio/data/projects";
+import { SITE_CONTAINER } from "@/lib/layout";
 import { pageMetadata } from "@/lib/site";
 import { ArrowLeft, CheckCircle2, ExternalLink, Github } from "lucide-react";
 
@@ -50,7 +51,7 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
   }
 
   return (
-    <div className="mx-auto md:max-w-3xl">
+    <div className={SITE_CONTAINER}>
       <div className="screen-line-bottom border-x border-line px-4 py-6">
         <Link
           href="/projects"
