@@ -26,7 +26,7 @@ export function SiteFooter() {
                 target="_blank"
                 rel="noopener"
               >
-                @{USER.name.replace(/\s+/g, "").toLowerCase()}
+                {USER.twitterHandle}
               </a>
             </dd>
           </Item>

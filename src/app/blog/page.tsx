@@ -8,7 +8,15 @@ import {
   PanelTitle,
 } from "@/components/panel";
 import { BLOG_POSTS } from "@/features/portfolio/data/blog";
+import { pageMetadata } from "@/lib/site";
 import { ArrowUpRight, BookOpen, Clock } from "lucide-react";
+
+export const metadata = pageMetadata({
+  title: "Blog",
+  description:
+    "Technical articles by Jahangir Abbas on RAG retrieval latency, multi-LLM consensus architectures, prompt engineering, and production AI guardrails.",
+  path: "/blog",
+});
 
 export default function BlogPage() {
   return (

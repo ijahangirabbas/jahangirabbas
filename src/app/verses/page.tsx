@@ -7,7 +7,15 @@ import {
   PanelTitle,
 } from "@/components/panel";
 import { POETIC_VERSES } from "@/features/portfolio/data/verses";
+import { pageMetadata } from "@/lib/site";
 import { Feather } from "lucide-react";
+
+export const metadata = pageMetadata({
+  title: "Verses of Thought",
+  description:
+    "Poetic verses and reflections by Jahangir Abbas on software craftsmanship, engineering philosophy, and the beauty of creation.",
+  path: "/verses",
+});
 
 export default function VersesPage() {
   return (

@@ -11,7 +11,6 @@ import {
   Link as LinkIcon,
   Mail,
   MapPin,
-  Phone,
   UserRound,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -53,12 +52,6 @@ export function Summary() {
         </IntroRow>
 
         <LocalTimeRow timeZone={USER.timeZone} />
-
-        <IntroRow icon={<Phone className="size-4" />}>
-          <a href={`tel:${USER.phone.replace(/\s/g, "")}`} className="link-underline">
-            {USER.phone}
-          </a>
-        </IntroRow>
 
         <IntroRow icon={<Mail className="size-4" />}>
           <a href={`mailto:${USER.email}`} className="link-underline">

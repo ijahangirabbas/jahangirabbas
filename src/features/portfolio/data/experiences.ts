@@ -65,7 +65,7 @@ export const EXPERIENCES_DATA: ExperienceItemData[] = [
   {
     id: "freelance-client-work",
     companyName: "Freelance Client Projects",
-    companyWebsite: "https://freelancer.com",
+    companyWebsite: "https://www.freelancer.com/u/ijahangirabbas",
     companyLogoText: "FL",
     location: "Worldwide",
     locationType: "Remote",

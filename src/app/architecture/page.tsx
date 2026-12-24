@@ -9,6 +9,14 @@ import {
 } from "@/components/panel";
 import { RAGPipelineVisualizer } from "@/components/rag-pipeline-visualizer";
 import { RAG_PIPELINE_STEPS } from "@/features/portfolio/data/architecture";
+import { pageMetadata } from "@/lib/site";
+
+export const metadata = pageMetadata({
+  title: "AI & System Architecture",
+  description:
+    "Jahangir Abbas deconstructs production RAG architecture: asynchronous ingestion workers, vector indexing, re-ranking, guardrails, and streaming LLM pipelines.",
+  path: "/architecture",
+});
 
 export default function ArchitecturePage() {
   return (

@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import {
   Panel,
@@ -9,10 +10,35 @@ import {
   SectionSeparator,
 } from "@/components/panel";
 import { PROJECTS } from "@/features/portfolio/data/projects";
+import { pageMetadata } from "@/lib/site";
 import { ArrowLeft, CheckCircle2, ExternalLink, Github } from "lucide-react";
 
 interface ProjectDetailPageProps {
   params: Promise<{ slug: string }>;
+}
+
+export function generateStaticParams() {
+  return PROJECTS.map((project) => ({ slug: project.id }));
+}
+
+export async function generateMetadata({
+  params,
+}: ProjectDetailPageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const project = PROJECTS.find((item) => item.id === slug);
+
+  if (!project) {
+    return {
+      title: "Project Not Found",
+      robots: { index: false, follow: false },
+    };
+  }
+
+  return pageMetadata({
+    title: project.title,
+    description: `${project.title}: ${project.description}`,
+    path: `/projects/${project.id}`,
+  });
 }
 
 export default async function ProjectDetailPage({ params }: ProjectDetailPageProps) {
