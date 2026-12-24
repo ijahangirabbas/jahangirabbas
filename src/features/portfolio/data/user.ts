@@ -13,19 +13,13 @@ export const USER = {
   ],
   jobs: [
     {
-      title: "Full-Stack Developer",
+      title: "AI Engineer & Full-Stack Developer",
       company: "Freelance",
       website: "https://www.freelancer.com/u/ijahangirabbas",
       experienceId: undefined,
     },
   ],
-  bio: "BS Information Technology student at the University of the Punjab with a strong interest in software engineering, artificial intelligence, and modern web technologies.",
-  flipSentences: [
-    "Building AI products, not just tutorials.",
-    "BS IT @ University of the Punjab.",
-    "Architecting RAG & LLM Systems.",
-    "Full-Stack Developer (Next.js / Node.js).",
-  ],
+  bio: "I build generative AI products, RAG systems, and full-stack web apps that ship to production.",
   company: {
     name: "Independent",
     website: "https://github.com/ijahangirabbas",

@@ -12,14 +12,12 @@ export const CERTIFICATIONS: CertificationItem[] = [
     title: "OpenAI API Deep Dive",
     issuer: "OpenAI / Independent",
     issueDate: "2025",
-    credentialURL: "https://platform.openai.com/docs",
   },
   {
     id: "nextjs-prod",
     title: "Next.js Production Patterns",
     issuer: "Vercel Ecosystem",
     issueDate: "2025",
-    credentialURL: "https://nextjs.org/docs",
   },
   {
     id: "rag-systems",
@@ -38,13 +36,11 @@ export const CERTIFICATIONS: CertificationItem[] = [
     title: "Vector Search & Hybrid Retrieval",
     issuer: "Qdrant / Applied Engineering",
     issueDate: "2025",
-    credentialURL: "https://qdrant.tech/documentation/",
   },
   {
     id: "fullstack-saas",
     title: "Full-Stack SaaS Delivery",
     issuer: "Jeem Labs Client Work",
     issueDate: "2024",
-    credentialURL: "https://thejeemlabs.com",
   },
 ];

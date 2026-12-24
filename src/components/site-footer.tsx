@@ -1,8 +1,7 @@
 import React from "react";
 import { USER } from "@/features/portfolio/data/user";
-import { SiteFooterInteractiveLogotype } from "./site-footer-brand";
 import { cn } from "@/lib/utils";
-import { FileText, Github, Linkedin, ShieldCheck, Twitter } from "lucide-react";
+import { FileText, Github, Linkedin, Twitter } from "lucide-react";
 
 export function SiteFooter() {
   const xHref = USER.twitter;
@@ -32,29 +31,6 @@ export function SiteFooter() {
           </Item>
 
           <Item>
-            <dt>Inspired by</dt>
-            <dd>
-              <ul>
-                <li><a
-                    className="link-underline"
-                    href=""
-                    target="_blank"
-                    rel="noopener"
-                  >
-                    Chanhdai
-                  </a></li>
-                {/* <li>shadcn/ui</li>
-                <li>Tailwind CSS</li>
-                <li>Vercel</li>
-                <li>Evil Charts</li>
-                <li>Devouring Details</li>
-                <li>Skiper UI</li> 
-                <li>Making Software</li> */}
-              </ul>
-            </dd>
-          </Item>
-
-          <Item>
             <dt>Deployed on</dt>
             <dd>Vercel</dd>
           </Item>
@@ -62,19 +38,14 @@ export function SiteFooter() {
           <Item>
             <dt>Analytics</dt>
             <dd>
-              <ul>
-                <li>
-                  <a
-                    className="link-underline"
-                    href="https://openpanel.dev?utm_source=jahangir&utm_medium=referral&utm_campaign=footer"
-                    target="_blank"
-                    rel="noopener"
-                  >
-                    OpenPanel
-                  </a>
-                </li>
-                
-              </ul>
+              <a
+                className="link-underline"
+                href="https://openpanel.dev?utm_source=jahangir&utm_medium=referral&utm_campaign=footer"
+                target="_blank"
+                rel="noopener"
+              >
+                OpenPanel
+              </a>
             </dd>
           </Item>
 
@@ -91,89 +62,67 @@ export function SiteFooter() {
               </a>
             </dd>
           </Item>
-
-          <Item>
-            <dt>License</dt>
-            <dd>
-              <a
-                className="link-underline"
-                href="https://github.com/ncdai/chanhdai.com/blob/main/LICENSE"
-                target="_blank"
-                rel="noopener"
-              >
-                MIT
-              </a>
-            </dd>
-          </Item>
         </dl>
 
         <div className="screen-line-top screen-line-bottom flex w-full before:z-[1] after:z-[1]">
-          <div className="mx-auto flex items-center justify-center gap-3 border-x border-line bg-background px-4">
-            <p> © {new Date().getFullYear()} {USER.name}. All Rights Reserved</p>
-            <Separator />
-            <a
-              className="flex items-center text-muted-foreground transition-[color] hover:text-foreground"
-              href={xHref}
-              target="_blank"
-              rel="noopener"
-              aria-label="X Profile"
-            >
-              <Twitter className="size-4" />
-            </a>
-
-            <Separator />
-
-            <a
-              className="flex items-center text-muted-foreground transition-[color] hover:text-foreground"
-              href={githubHref}
-              target="_blank"
-              rel="noopener"
-              aria-label="GitHub Profile"
-            >
-              <Github className="size-4" />
-            </a>
-
-            <Separator />
-
-            <a
-              className="flex items-center text-muted-foreground transition-[color] hover:text-foreground"
-              href={linkedinHref}
-              target="_blank"
-              rel="noopener"
-              aria-label="LinkedIn Profile"
-            >
-              <Linkedin className="size-4" />
-            </a>
-
-            <Separator />
-
-            <a
-              className="flex items-center text-muted-foreground transition-[color] hover:text-foreground"
-              href="/llm.txt"
-              target="_blank"
-              rel="noopener"
-              aria-label="llm.txt summary"
-              title="llm.txt"
-            >
-              <FileText className="size-4" />
-            </a>
-
-
-            
+          <div className="mx-auto flex w-full flex-col items-center justify-center gap-3 border-x border-line bg-background px-4 py-3 sm:flex-row sm:gap-3 sm:py-0">
+            <p className="text-center text-xs text-muted-foreground sm:text-sm" suppressHydrationWarning>
+              © {new Date().getFullYear()} {USER.name}
+            </p>
+            <div className="flex items-center justify-center">
+              <a
+                className="flex h-11 items-center px-3 text-muted-foreground transition-[color] hover:text-foreground"
+                href={xHref}
+                target="_blank"
+                rel="noopener"
+                aria-label="X Profile"
+              >
+                <Twitter className="size-4" />
+              </a>
+              <Separator />
+              <a
+                className="flex h-11 items-center px-3 text-muted-foreground transition-[color] hover:text-foreground"
+                href={githubHref}
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub Profile"
+              >
+                <Github className="size-4" />
+              </a>
+              <Separator />
+              <a
+                className="flex h-11 items-center px-3 text-muted-foreground transition-[color] hover:text-foreground"
+                href={linkedinHref}
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn Profile"
+              >
+                <Linkedin className="size-4" />
+              </a>
+              <Separator />
+              <a
+                className="flex h-11 items-center px-3 text-muted-foreground transition-[color] hover:text-foreground"
+                href="/llm.txt"
+                target="_blank"
+                rel="noopener"
+                aria-label="llm.txt summary"
+                title="llm.txt"
+              >
+                <FileText className="size-4" />
+              </a>
+            </div>
           </div>
         </div>
       </div>
 
-      <SiteFooterInteractiveLogotype />
-
-      <div className="h-(--fade-bottom-height)" />
+      <div className="h-8" />
       <div className="pb-[env(safe-area-inset-bottom,0)]" />
     </footer>
   );
 }
 
 function Separator({ className, ...props }: React.ComponentProps<"div">) {
-  return <div className={cn("flex h-11 w-px bg-line", className)} {...props} />;
+  return <div className={cn("flex h-6 w-px bg-line sm:h-11", className)} {...props} />;
 }
 
 function Item({ className, ...props }: React.ComponentProps<"div">) {

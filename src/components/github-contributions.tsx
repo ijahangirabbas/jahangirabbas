@@ -101,34 +101,39 @@ export function GitHubContributions() {
       </PanelHeader>
 
       <PanelContent className="flex flex-col gap-4">
-        <div className="overflow-x-auto pb-2 scrollbar-none relative">
+        <div className="relative min-w-0">
           {loading && (
             <div className="absolute inset-0 z-10 flex items-center justify-center bg-background/60 backdrop-blur-xs">
               <Loader2 className="size-5 animate-spin text-primary" />
             </div>
           )}
 
-          <div className="flex gap-1 min-w-[620px]">
-            {weeksData.map((week, wIdx) => (
-              <div key={wIdx} className="flex flex-col gap-1">
-                {week.map((level, dIdx) => {
-                  let bgClass = "bg-muted/40 border-line/40";
-                  if (level === 1) bgClass = "bg-emerald-950/60 border-emerald-800/40";
-                  if (level === 2) bgClass = "bg-emerald-800/80 border-emerald-700/60";
-                  if (level === 3) bgClass = "bg-emerald-600 border-emerald-500";
-                  if (level === 4) bgClass = "bg-emerald-400 border-emerald-300";
+          <div className="overflow-x-auto overscroll-x-contain pb-2 [-webkit-overflow-scrolling:touch]">
+            <div className="flex w-max gap-[3px] sm:gap-1">
+              {weeksData.map((week, wIdx) => (
+                <div key={wIdx} className="flex flex-col gap-[3px] sm:gap-1">
+                  {week.map((level, dIdx) => {
+                    let bgClass = "bg-muted/40 border-line/40";
+                    if (level === 1) bgClass = "bg-emerald-950/60 border-emerald-800/40";
+                    if (level === 2) bgClass = "bg-emerald-800/80 border-emerald-700/60";
+                    if (level === 3) bgClass = "bg-emerald-600 border-emerald-500";
+                    if (level === 4) bgClass = "bg-emerald-400 border-emerald-300";
 
-                  return (
-                    <div
-                      key={dIdx}
-                      className={`size-2.5 rounded-[2px] border ${bgClass} transition-all hover:scale-125`}
-                      title={`Level ${level} activity`}
-                    />
-                  );
-                })}
-              </div>
-            ))}
+                    return (
+                      <div
+                        key={dIdx}
+                        className={`size-2 rounded-[2px] border sm:size-2.5 ${bgClass} transition-all hover:scale-125`}
+                        title={`Level ${level} activity`}
+                      />
+                    );
+                  })}
+                </div>
+              ))}
+            </div>
           </div>
+          <p className="mt-1 font-mono text-[10px] text-muted-foreground sm:hidden">
+            Swipe to see the full year
+          </p>
         </div>
 
         <div className="flex flex-wrap items-center justify-between gap-2 border-t border-line pt-3 text-xs text-muted-foreground">

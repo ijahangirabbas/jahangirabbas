@@ -1,6 +1,7 @@
 export type PipelineStep = {
   step: number;
   title: string;
+  shortTitle: string;
   component: string;
   description: string;
   tech: string;
@@ -11,6 +12,7 @@ export const RAG_PIPELINE_STEPS: PipelineStep[] = [
   {
     step: 1,
     title: "Multi-Format Ingestion",
+    shortTitle: "Ingest",
     component: "Amazon S3 Storage",
     description: "Accepts PDFs, text files, URLs, and YouTube video transcripts via presigned S3 upload URLs.",
     tech: "Amazon S3 / Presigned URLs",
@@ -19,6 +21,7 @@ export const RAG_PIPELINE_STEPS: PipelineStep[] = [
   {
     step: 2,
     title: "Asynchronous Queue Dispatch",
+    shortTitle: "Queue",
     component: "BullMQ & Redis / Valkey",
     description: "Ingestion events are pushed into Redis task queues to process document parsing asynchronously.",
     tech: "BullMQ + Aiven Valkey",
@@ -27,6 +30,7 @@ export const RAG_PIPELINE_STEPS: PipelineStep[] = [
   {
     step: 3,
     title: "Document Extraction & Chunking",
+    shortTitle: "Chunk",
     component: "Hybrid Extraction Engine",
     description: "Parses text, removes formatting noise, and applies semantic boundary chunking with token overlaps.",
     tech: "LangChain / Custom Chunkers",
@@ -35,6 +39,7 @@ export const RAG_PIPELINE_STEPS: PipelineStep[] = [
   {
     step: 4,
     title: "Dense Vector Embedding",
+    shortTitle: "Embed",
     component: "OpenAI Embeddings Engine",
     description: "Generates high-dimensional vector representations (`text-embedding-3-small` / `large`) for each chunk.",
     tech: "OpenAI Embeddings API",
@@ -43,6 +48,7 @@ export const RAG_PIPELINE_STEPS: PipelineStep[] = [
   {
     step: 5,
     title: "Vector Indexing & Hybrid Search",
+    shortTitle: "Index",
     component: "Qdrant Vector Database",
     description: "Stores embeddings in Qdrant collections with payload filtering for user/document scope isolation.",
     tech: "Qdrant DB",
@@ -51,6 +57,7 @@ export const RAG_PIPELINE_STEPS: PipelineStep[] = [
   {
     step: 6,
     title: "Context Re-ranking & Guardrails",
+    shortTitle: "Re-rank",
     component: "Re-ranker & Safety Gate",
     description: "Re-ranks top-K retrieved candidates using cross-encoders and passes input through safety guardrails.",
     tech: "Cohere Re-rank / Custom Guardrails",
@@ -59,6 +66,7 @@ export const RAG_PIPELINE_STEPS: PipelineStep[] = [
   {
     step: 7,
     title: "LLM Synthesis & Evidence Citation",
+    shortTitle: "Stream",
     component: "Streaming Generation Engine",
     description: "Synthesizes final answer with verbatim source citations, rendering right-sidebar evidence cards.",
     tech: "OpenAI GPT-4o / Streaming",

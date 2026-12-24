@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BLOG_POSTS } from "@/features/portfolio/data/blog";
 import { pageMetadata } from "@/lib/site";
+import { MarkdownContent } from "@/lib/markdown";
 import { ArrowLeft, Clock, Calendar } from "lucide-react";
 
 interface BlogPostPageProps {
@@ -72,24 +73,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         <p className="mt-1 text-sm font-medium text-muted-foreground font-mono">{post.subtitle}</p>
       </div>
 
-      <article className="screen-line-bottom border-x border-line px-4 py-6 leading-relaxed text-sm text-foreground/90 space-y-4">
-        {post.content.split("\n\n").map((paragraph, idx) => {
-          if (paragraph.startsWith("### ")) {
-            return (
-              <h3 key={idx} className="text-base font-medium text-foreground pt-3 border-t border-line">
-                {paragraph.replace("### ", "")}
-              </h3>
-            );
-          }
-          if (paragraph.startsWith("```")) {
-            return (
-              <pre key={idx} className="border border-line bg-muted/40 p-3 font-mono text-[11px] overflow-x-auto text-foreground">
-                <code>{paragraph.replace(/```[a-z]*/g, "").trim()}</code>
-              </pre>
-            );
-          }
-          return <p key={idx}>{paragraph}</p>;
-        })}
+      <article className="screen-line-bottom border-x border-line px-4 py-6">
+        <MarkdownContent content={post.content} />
       </article>
     </div>
   );
