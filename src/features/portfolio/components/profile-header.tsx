@@ -14,11 +14,11 @@ export function ProfileHeader() {
       </div>
 
       <div className="flex flex-col gap-2">
-        <h1 className="font-heading text-[2rem]/none font-medium tracking-tight text-foreground">
+        <h1 className="font-heading text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
           {USER.displayName}
         </h1>
 
-        <p className="font-mono text-sm font-medium text-muted-foreground">
+        <p className="text-sm font-medium text-muted-foreground sm:text-base">
           {USER.title}
         </p>
 

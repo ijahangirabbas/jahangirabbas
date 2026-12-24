@@ -17,7 +17,7 @@ const MINDSET_ITEMS = [
   {
     icon: Zap,
     title: "Products Over Tutorials",
-    body: "Focusing on production-ready products (Chaibook LLM, Equilibrium AI, NetLens AI) with guardrails and streaming.",
+    body: "Focusing on production-ready products (ChaiBook LLM, Equilibrium AI, NetLens AI) with guardrails and streaming.",
   },
   {
     icon: Layers,
