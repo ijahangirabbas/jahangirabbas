@@ -8,7 +8,15 @@ import {
   PanelTitle,
 } from "@/components/panel";
 import { PROJECTS } from "@/features/portfolio/data/projects";
+import { pageMetadata } from "@/lib/site";
 import { ArrowUpRight, ExternalLink, Github, Lock } from "lucide-react";
+
+export const metadata = pageMetadata({
+  title: "Projects",
+  description:
+    "Case studies of Jahangir Abbas projects, including Chaibook LLM, Equilibrium AI, RAG Subtitle Search, Persona AI, and freelance client platforms.",
+  path: "/projects",
+});
 
 export default function ProjectsPage() {
   return (

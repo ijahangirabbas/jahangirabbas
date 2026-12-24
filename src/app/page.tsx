@@ -16,6 +16,14 @@ import {
 // import { JeemLabsCard } from "@/features/portfolio/components/jeem-labs-card";
 import { GitHubContributions } from "@/components/github-contributions";
 import { SectionSeparator } from "@/components/panel";
+import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, pageMetadata } from "@/lib/site";
+
+export const metadata = pageMetadata({
+  title: DEFAULT_TITLE,
+  description: DEFAULT_DESCRIPTION,
+  path: "/",
+  absoluteTitle: true,
+});
 
 export default function HomePage() {
   return (
