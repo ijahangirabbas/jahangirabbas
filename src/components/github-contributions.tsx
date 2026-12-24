@@ -23,9 +23,9 @@ export function GitHubContributions() {
   const [loading, setLoading] = useState(false);
   const [totalContributions, setTotalContributions] = useState(1428);
   
-  // Default grid matrix (44 weeks x 7 days)
+  // Default grid matrix (53 weeks x 7 days) so the heatmap fills the wide frame
   const [weeksData, setWeeksData] = useState<number[][]>(() =>
-    Array.from({ length: 44 }, (_, wIndex) =>
+    Array.from({ length: 53 }, (_, wIndex) =>
       Array.from({ length: 7 }, (_, dIndex) => {
         const seed = (wIndex * 7 + dIndex * 13) % 17;
         let count = 0;
@@ -59,7 +59,7 @@ export function GitHubContributions() {
             weeks.push(days.slice(i, i + 7).map((d) => d.level));
           }
           if (weeks.length > 0) {
-            setWeeksData(weeks.slice(-44));
+            setWeeksData(weeks.slice(-53));
           }
         }
       } catch (err) {

@@ -12,6 +12,7 @@ import { CertificationsShowcase } from "@/features/portfolio/components/certific
 import { GitHubContributions } from "@/components/github-contributions";
 import { SectionSeparator } from "@/components/panel";
 import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, pageMetadata } from "@/lib/site";
+import { SITE_CONTAINER } from "@/lib/layout";
 
 export const metadata = pageMetadata({
   title: DEFAULT_TITLE,
@@ -23,7 +24,7 @@ export const metadata = pageMetadata({
 export default function HomePage() {
   return (
     <div className="**:data-[slot=panel]:scroll-mt-[calc(var(--header-height)+var(--separator-height))]">
-      <div className="mx-auto w-full md:max-w-3xl">
+      <div className={SITE_CONTAINER}>
         <ProfileHeader />
         <Summary />
         <SocialLinks />

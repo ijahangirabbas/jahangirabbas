@@ -9,6 +9,7 @@ import {
 } from "@/components/panel";
 import { BLOG_POSTS } from "@/features/portfolio/data/blog";
 import { pageMetadata } from "@/lib/site";
+import { SITE_CONTAINER } from "@/lib/layout";
 import { ArrowUpRight, BookOpen, Clock } from "lucide-react";
 
 export const metadata = pageMetadata({
@@ -20,7 +21,7 @@ export const metadata = pageMetadata({
 
 export default function BlogPage() {
   return (
-    <div className="mx-auto md:max-w-3xl">
+    <div className={SITE_CONTAINER}>
       <div className="screen-line-bottom border-x border-line px-4 py-6">
         <div className="flex items-center gap-2 text-muted-foreground font-mono text-xs uppercase tracking-wider mb-1">
           <BookOpen className="size-4" />
@@ -29,7 +30,7 @@ export default function BlogPage() {
         <h1 className="font-heading text-3xl font-medium tracking-tight text-foreground">
           Technical Articles
         </h1>
-        <p className="mt-2 text-sm text-muted-foreground leading-relaxed max-w-lg">
+        <p className="mt-2 text-sm text-muted-foreground leading-relaxed max-w-2xl">
           Deep dives into RAG retrieval latency, multi-LLM consensus architectures, prompt engineering patterns, and production system guardrails.
         </p>
       </div>
@@ -45,7 +46,7 @@ export default function BlogPage() {
             </PanelHeader>
             <PanelContent className="flex flex-col gap-3">
               <p className="text-xs font-mono text-muted-foreground font-medium">{post.subtitle}</p>
-              <p className="text-xs text-muted-foreground leading-relaxed">{post.excerpt}</p>
+              <p className="max-w-3xl text-xs text-muted-foreground leading-relaxed">{post.excerpt}</p>
 
               <div className="flex items-center justify-between border-t border-line pt-3 text-xs">
                 <div className="flex items-center gap-1.5 font-mono text-muted-foreground">

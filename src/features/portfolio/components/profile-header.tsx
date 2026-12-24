@@ -22,7 +22,7 @@ export function ProfileHeader() {
           {USER.title}
         </p>
 
-        <p className="max-w-xl text-sm leading-relaxed text-muted-foreground">
+        <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground">
           {USER.bio}
         </p>
       </div>

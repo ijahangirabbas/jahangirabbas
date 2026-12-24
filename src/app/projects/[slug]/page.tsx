@@ -11,6 +11,7 @@ import {
 } from "@/components/panel";
 import { PROJECTS } from "@/features/portfolio/data/projects";
 import { pageMetadata } from "@/lib/site";
+import { SITE_CONTAINER } from "@/lib/layout";
 import { ArrowLeft, CheckCircle2, ExternalLink, Github } from "lucide-react";
 
 interface ProjectDetailPageProps {
@@ -50,7 +51,7 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
   }
 
   return (
-    <div className="mx-auto md:max-w-3xl">
+    <div className={SITE_CONTAINER}>
       <div className="screen-line-bottom border-x border-line px-4 py-6">
         <Link
           href="/projects"
@@ -67,7 +68,7 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
           <span className="font-mono text-xs text-muted-foreground">{project.category}</span>
         </div>
         <p className="mt-1 text-sm font-medium text-muted-foreground font-mono">{project.subtitle}</p>
-        <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{project.description}</p>
+        <p className="mt-2 max-w-2xl text-sm text-muted-foreground leading-relaxed">{project.description}</p>
       </div>
 
       <Panel>
