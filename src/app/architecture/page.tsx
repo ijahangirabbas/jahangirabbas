@@ -10,6 +10,7 @@ import {
 import { RAGPipelineVisualizer } from "@/components/rag-pipeline-visualizer";
 import { RAG_PIPELINE_STEPS } from "@/features/portfolio/data/architecture";
 import { pageMetadata } from "@/lib/site";
+import { SITE_CONTAINER } from "@/lib/layout";
 
 export const metadata = pageMetadata({
   title: "AI & System Architecture",
@@ -20,12 +21,12 @@ export const metadata = pageMetadata({
 
 export default function ArchitecturePage() {
   return (
-    <div className="mx-auto md:max-w-3xl">
+    <div className={SITE_CONTAINER}>
       <div className="screen-line-top screen-line-bottom border-x border-line px-4 py-6">
         <h1 className="font-heading text-3xl font-medium tracking-tight text-foreground">
           AI & System Architecture
         </h1>
-        <p className="mt-2 text-sm text-muted-foreground">
+        <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
           Deconstruction of asynchronous ingestion workers, vector database indexing, and streaming LLM pipelines.
         </p>
       </div>

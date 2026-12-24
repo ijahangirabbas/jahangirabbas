@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BLOG_POSTS } from "@/features/portfolio/data/blog";
 import { pageMetadata } from "@/lib/site";
+import { ARTICLE_PROSE, SITE_CONTAINER } from "@/lib/layout";
 import { MarkdownContent } from "@/lib/markdown";
 import { ArrowLeft, Clock, Calendar } from "lucide-react";
 
@@ -45,7 +46,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   }
 
   return (
-    <div className="mx-auto md:max-w-3xl">
+    <div className={SITE_CONTAINER}>
       <div className="screen-line-bottom border-x border-line px-4 py-6">
         <Link
           href="/blog"
@@ -74,7 +75,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       </div>
 
       <article className="screen-line-bottom border-x border-line px-4 py-6">
-        <MarkdownContent content={post.content} />
+        <div className={ARTICLE_PROSE}>
+          <MarkdownContent content={post.content} />
+        </div>
       </article>
     </div>
   );

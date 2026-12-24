@@ -10,6 +10,7 @@ import { Command, Feather, Menu, X } from "lucide-react";
 import { USER } from "@/features/portfolio/data/user";
 import { JamLogoMark } from "./jam-logo-mark";
 import { cn } from "@/lib/utils";
+import { SITE_CONTAINER } from "@/lib/layout";
 
 const NAV_LINKS = [
   { href: "/projects", label: "Projects" },
@@ -58,7 +59,7 @@ export function SiteHeader({ onOpenCommandMenu }: SiteHeaderProps) {
   return (
     <header className="sticky top-0 z-50 max-w-screen bg-background px-2">
       <div className="screen-line-bottom bg-muted/40 py-1.5 text-center text-xs text-muted-foreground">
-        <div className="mx-auto flex md:max-w-3xl items-center justify-center gap-2 border-x border-line px-4">
+        <div className={cn(SITE_CONTAINER, "flex items-center justify-center gap-2 border-x border-line px-4")}>
           <Feather className="size-3 shrink-0 text-muted-foreground" />
           <span className="truncate italic font-serif text-foreground/90">
             &ldquo;{currentVerse.text}&rdquo;
@@ -70,7 +71,7 @@ export function SiteHeader({ onOpenCommandMenu }: SiteHeaderProps) {
         </div>
       </div>
 
-      <div className="screen-line-top screen-line-bottom mx-auto flex h-(--header-height) items-center justify-between gap-2 border-x border-line px-2 sm:gap-4 md:max-w-3xl">
+      <div className={cn(SITE_CONTAINER, "screen-line-top screen-line-bottom flex h-(--header-height) items-center justify-between gap-2 border-x border-line px-2 sm:gap-4")}>
         <Link href="/" className="flex items-center gap-2.5 group" aria-label="Home">
           <JamLogoMark className="size-8 group-hover:scale-105 transition-transform" />
           <span className="text-sm font-semibold tracking-tight text-foreground group-hover:text-primary transition-colors">
@@ -135,7 +136,7 @@ export function SiteHeader({ onOpenCommandMenu }: SiteHeaderProps) {
           <nav
             id="mobile-nav"
             aria-label="Mobile"
-            className="relative z-50 mx-auto border-x border-b border-line bg-background md:max-w-3xl"
+            className={cn(SITE_CONTAINER, "relative z-50 border-x border-b border-line bg-background")}
           >
             <ul className="flex flex-col">
               {NAV_LINKS.map((item) => {

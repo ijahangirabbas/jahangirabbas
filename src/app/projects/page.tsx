@@ -9,6 +9,7 @@ import {
 } from "@/components/panel";
 import { PROJECTS } from "@/features/portfolio/data/projects";
 import { pageMetadata } from "@/lib/site";
+import { SITE_CONTAINER } from "@/lib/layout";
 import { ArrowUpRight, ExternalLink, Github, Lock } from "lucide-react";
 
 export const metadata = pageMetadata({
@@ -20,12 +21,12 @@ export const metadata = pageMetadata({
 
 export default function ProjectsPage() {
   return (
-    <div className="mx-auto md:max-w-3xl">
+    <div className={SITE_CONTAINER}>
       <div className="screen-line-bottom border-x border-line px-4 py-6">
         <h1 className="font-heading text-3xl font-medium tracking-tight text-foreground">
           Projects Directory
         </h1>
-        <p className="mt-2 text-sm text-muted-foreground">
+        <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
           Production applications, RAG pipelines, multi-LLM consensus engines, and freelance client platforms.
         </p>
       </div>
@@ -41,7 +42,7 @@ export default function ProjectsPage() {
               <PanelDescription className="py-2 text-sm">{project.subtitle}</PanelDescription>
             </PanelHeader>
             <PanelContent className="flex flex-col gap-3">
-              <p className="text-xs text-muted-foreground leading-relaxed">{project.description}</p>
+              <p className="max-w-3xl text-xs text-muted-foreground leading-relaxed">{project.description}</p>
 
               {project.metrics && (
                 <div className="flex flex-wrap gap-2 border border-line p-2.5 text-xs">
