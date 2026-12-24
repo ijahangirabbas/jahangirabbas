@@ -39,7 +39,7 @@ export const EXPERIENCES_DATA: ExperienceItemData[] = [
         isOngoing: true,
         duration: "2y 7m",
         descriptionBulletPoints: [
-          "Architected Chaibook LLM, a flagship document intelligence platform handling multi-format ingest (PDF, URL, YouTube) with Qdrant vector retrieval.",
+          "Architected ChaiBook LLM, a flagship document intelligence platform handling multi-format ingest (PDF, URL, YouTube) with Qdrant vector retrieval.",
           "Designed Equilibrium AI, a multi-LLM consensus & synthesis engine processing parallel model streams.",
           "Engineered Persona AI chat application with real-time persona switching and session memory storage.",
           "Built asynchronous background ingestion worker pipelines using S3, BullMQ, Valkey (Aiven), and Qdrant vector database.",

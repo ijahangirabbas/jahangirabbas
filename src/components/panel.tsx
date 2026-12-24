@@ -29,7 +29,7 @@ function PanelTitle({ className, ...props }: React.ComponentProps<"h2">) {
     <h2
       data-slot="panel-title"
       className={cn(
-        "py-2 font-heading text-3xl font-medium tracking-tight text-balance",
+        "py-2 font-heading text-2xl font-semibold tracking-tight text-balance sm:text-[28px]",
         className
       )}
       {...props}

@@ -35,33 +35,35 @@ export function ProjectsShowcase() {
         {PROJECTS.filter((p) => p.featured).map((project) => (
           <div
             key={project.id}
-            className="group screen-line-top min-w-0 border-line p-4 md:odd:border-r"
+            className="group screen-line-top flex h-full min-w-0 flex-col justify-between border-line p-4 md:odd:border-r"
           >
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <h3 className="text-base font-semibold tracking-tight text-foreground">
-                {project.title}
-              </h3>
-              <span className="font-mono text-[10px] text-muted-foreground">
-                {project.category}
-              </span>
-            </div>
-
-            <p className="mt-1 text-xs font-medium text-muted-foreground font-mono">
-              {project.subtitle}
-            </p>
-            <p className="mt-2 max-w-2xl text-xs text-muted-foreground leading-relaxed">
-              {project.description}
-            </p>
-
-            <div className="mt-3 flex flex-wrap gap-1.5">
-              {project.tags.map((tag) => (
-                <span
-                  key={tag}
-                  className="border border-line px-2 py-0.5 font-mono text-[10px] text-foreground/80"
-                >
-                  {tag}
+            <div>
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h3 className="text-base font-semibold tracking-tight text-foreground">
+                  {project.title}
+                </h3>
+                <span className="font-mono text-[10px] text-muted-foreground">
+                  {project.category}
                 </span>
-              ))}
+              </div>
+
+              <p className="mt-1 text-xs font-medium text-muted-foreground">
+                {project.subtitle}
+              </p>
+              <p className="mt-2 max-w-2xl text-xs leading-relaxed text-muted-foreground">
+                {project.description}
+              </p>
+
+              <div className="mt-3 flex flex-wrap gap-1.5">
+                {project.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="border border-line px-2 py-0.5 font-mono text-[10px] text-foreground/80"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
             </div>
 
             <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-3 text-xs">

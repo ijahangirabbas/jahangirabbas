@@ -21,7 +21,7 @@ export const BLOG_POSTS: BlogPost[] = [
     content: `
 Retrieval-Augmented Generation (RAG) applications often suffer from a fundamental trade-off: naive dense vector search is fast but misses specific domain keywords, while exhaustive hybrid search can bloat query latency beyond acceptable UX budgets.
 
-In building **Chaibook LLM**, we set a strict latency budget of **<350ms p95** for vector retrieval and re-ranking across multi-document PDF and web transcript collections.
+In building **ChaiBook LLM**, we set a strict latency budget of **<350ms p95** for vector retrieval and re-ranking across multi-document PDF and web transcript collections.
 
 ### 1. Hybrid Sparse + Dense Vector Searching
 
@@ -98,7 +98,7 @@ Production AI systems require deterministic safety guarantees. Input guardrails 
 
 ### Output Verification Gate
 
-Before rendering a response in Chaibook LLM:
+Before rendering a response in ChaiBook LLM:
 - Zod schemas enforce structured JSON citation arrays containing verbatim source text snippets and page numbers.
 - If confidence score drops below 0.85, the system automatically appends a fallback disclaimer asking the user to verify the source evidence in the right sidebar.
 `,
