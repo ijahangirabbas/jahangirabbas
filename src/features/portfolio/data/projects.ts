@@ -4,7 +4,12 @@ export type Project = {
   subtitle: string;
   description: string;
   featured: boolean;
-  category: "AI & RAG Systems" | "Desktop Apps" | "Full-Stack SaaS" | "Client Projects";
+  category:
+    | "AI & RAG Systems"
+    | "Desktop Apps"
+    | "Full-Stack SaaS"
+    | "Client Projects"
+    | "Chrome Extensions";
   tags: string[];
   metrics?: {
     latency?: string;
@@ -17,9 +22,41 @@ export type Project = {
   liveUrl?: string;
   demoUrl?: string;
   githubPrivate?: boolean;
+  pagePath?: string;
+  pageLabel?: string;
+  liveLabel?: string;
 };
 
+export function projectPagePath(project: Project): string {
+  return project.pagePath ?? `/projects/${project.id}`;
+}
+
 export const PROJECTS: Project[] = [
+  {
+    id: "tabflow",
+    title: "TabFlow",
+    subtitle: "Keyboard-First Previous Tab Switcher & Workspaces for Chrome",
+    description:
+      "Free Chrome extension that adds Alt+S to jump back to your previous tab across windows, plus saved workspaces, recovery snapshots, and duplicate tab review. 100% local-only, with no account required.",
+    featured: false,
+    category: "Chrome Extensions",
+    tags: ["Chrome Extension", "Keyboard Shortcuts", "MRU Tabs", "Workspaces", "Local-Only"],
+    features: [
+      "Keyboard-first MRU tab switcher across Chrome windows",
+      "Alt+S jumps back to your previous tab",
+      "Alt+Shift+2 and Alt+Shift+3 jump to your 2nd and 3rd most recent tabs across windows",
+      "Saved workspaces and recovery snapshots",
+      "Duplicate tab review",
+      "100% local-only privacy, no account required, no cloud sync or tracking",
+    ],
+    architectureSummary:
+      "Chrome extension → local MRU tab trail → keyboard shortcuts → saved workspaces and recovery snapshots in Chrome storage.",
+    githubUrl: "https://github.com/ijahangirabbas/tabflow",
+    liveUrl: "https://chromewebstore.google.com/detail/tabflow/mhibinnmahppiepmfobjjieomigpoobm",
+    pagePath: "/tabflow",
+    pageLabel: "View Product Page",
+    liveLabel: "Install",
+  },
   {
     id: "chaibook-llm",
     title: "ChaiBook LLM",
