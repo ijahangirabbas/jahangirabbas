@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import {
   Panel,
   PanelContent,
@@ -19,7 +19,9 @@ interface ProjectDetailPageProps {
 }
 
 export function generateStaticParams() {
-  return PROJECTS.map((project) => ({ slug: project.id }));
+  return PROJECTS.filter((project) => !project.pagePath).map((project) => ({
+    slug: project.id,
+  }));
 }
 
 export async function generateMetadata({
@@ -35,6 +37,14 @@ export async function generateMetadata({
     };
   }
 
+  if (project.pagePath) {
+    return pageMetadata({
+      title: project.title,
+      description: `${project.title}: ${project.description}`,
+      path: project.pagePath,
+    });
+  }
+
   return pageMetadata({
     title: project.title,
     description: `${project.title}: ${project.description}`,
@@ -48,6 +58,10 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
 
   if (!project) {
     notFound();
+  }
+
+  if (project.pagePath) {
+    redirect(project.pagePath);
   }
 
   return (
