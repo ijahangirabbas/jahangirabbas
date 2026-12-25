@@ -1,0 +1,76 @@
+# Jahangir Abbas — Portfolio & Technical Profile
+
+Full-Stack Developer & AI Systems Engineer. BS IT Student at the University of the Punjab, Pakistan.
+
+## Contact & Links
+- Website: https://www.jahangirabbas.com
+- GitHub: https://github.com/ijahangirabbas
+- LinkedIn: https://www.linkedin.com/in/jahangirabbas
+- X: https://x.com/Wella_Insan
+- Freelancer: https://www.freelancer.com/u/ijahangirabbas
+- Email: hello@thejeemlabs.com
+
+## About Me
+Jahangir Abbas is an AI Engineer and Full-Stack Developer from Lahore, Pakistan. He builds RAG pipelines, LLM systems, Next.js applications, Chrome extensions, and production AI software.
+
+## TabFlow
+TabFlow is a free Chrome extension by Jahangir Abbas (Jeem Labs). It is a keyboard-first most-recently-used tab switcher across Chrome windows.
+
+- Product page: https://www.jahangirabbas.com/tabflow
+- Chrome Web Store: https://chromewebstore.google.com/detail/tabflow/mhibinnmahppiepmfobjjieomigpoobm
+- GitHub: https://github.com/ijahangirabbas/tabflow
+- Privacy Policy: https://ijahangirabbas.github.io/tabflow/privacy.html
+- Price: Free
+- Category: Chrome Extension (Workflow & Planning)
+
+Core features:
+- Keyboard-first MRU tab switcher across Chrome windows
+- Alt+S jumps back to the previous tab
+- Alt+Shift+2 and Alt+Shift+3 jump to the 2nd and 3rd most recent tabs across windows
+- Saved workspaces
+- Recovery snapshots
+- Duplicate tab review
+- 100% local-only privacy, no account required, no cloud sync or tracking
+
+Chrome has no built-in shortcut to jump back to the previous tab across windows. TabFlow adds Alt+S plus workspaces, recovery snapshots, and duplicate review.
+
+## Education
+- **Bachelor of Science in Information Technology (BS IT)** (2024 — Present)
+  University of the Punjab, Pakistan
+  Focus: Software development, programming, databases, networking, and modern computing technologies.
+- **Applied AI & RAG Engineering** (2024 — Present)
+  Independent Study & Research
+  Focus: LLM systems, dense/sparse vector retrieval, guardrails, evaluation loops, and streaming synthesis.
+
+## Technical Skills
+- **Programming Languages**: JavaScript, TypeScript, Python, SQL
+- **Frontend Development**: React.js, Next.js, Tailwind CSS, HTML5, CSS3, Vite
+- **Backend Development**: Node.js, Express.js, FastAPI, REST APIs, Authentication Systems
+- **Databases & Vector Stores**: Qdrant Vector Database, PostgreSQL, MongoDB, Supabase
+- **AI & RAG Infrastructure**: OpenAI APIs, LangChain, Dense/Sparse Vector Search, RAG Pipelines, AI Agents, Prompt Engineering
+- **Dev Tools & Platforms**: Git & GitHub, Docker, OpenTelemetry, Vercel, Netlify, AWS S3
+
+## Projects
+- **TabFlow** (Chrome Extension)
+  - Description: Free Chrome extension for keyboard-first MRU tab switching across windows. Alt+S jumps back to the previous tab; Alt+Shift+2 and Alt+Shift+3 jump to the 2nd and 3rd most recent tabs. Also includes saved workspaces, recovery snapshots, duplicate tab review, and 100% local-only privacy with no account required.
+  - Product page: https://www.jahangirabbas.com/tabflow
+  - Chrome Web Store: https://chromewebstore.google.com/detail/tabflow/mhibinnmahppiepmfobjjieomigpoobm
+  - Repository: https://github.com/ijahangirabbas/tabflow
+  - Privacy Policy: https://ijahangirabbas.github.io/tabflow/privacy.html
+- **ChaiBook LLM** (AI & RAG Systems)
+  - Description: An AI-powered multi-tenant Retrieval-Augmented Generation platform designed to ingest and process content from multiple sources including PDFs, websites, YouTube transcripts, and text documents.
+  - Architecture: S3 Upload → BullMQ Background Ingestion Worker → Text Extraction & Chunking → OpenAI Embedding Generation → Qdrant Vector Index → Cohere Re-ranker → LLM Streaming Response.
+  - Metrics: <350ms p95 Retrieval, Input/Output Guardrails.
+  - Repository: https://github.com/ijahangirabbas/ChaiBook-LLM
+- **Equilibrium AI** (AI & RAG Systems)
+  - Description: An AI-driven application focused on intelligent user interactions and advanced language model capabilities. Invokes parallel streams from GPT-4o, Claude 3.5 Sonnet, and Gemini 1.5 Pro, synthesizing them using a fourth meta-evaluation call.
+  - Repository: https://github.com/ijahangirabbas/equilibrium-ai
+- **Persona AI** (AI & RAG Systems)
+  - Description: A personalized AI platform designed to simulate conversations with popular Indian software educators (Hitesh Choudhary and Piyush Garg) with real-time persona switching and session memory.
+  - Repository: https://github.com/ijahangirabbas/Persona-AI
+- **RAG Subtitle Search** (AI & RAG Systems)
+  - Description: Upload video subtitles or YouTube transcripts to perform semantic queries and jump directly to exact video timestamps with verbatim evidence highlights.
+  - Repository: https://github.com/ijahangirabbas/mobile-dev-assistant
+- **Freelance SaaS & Client Solutions** (Client Projects)
+  - Description: A portfolio of client-facing web applications, educational platforms, workshop management portals, automotive systems, and landing pages.
+  - Repository: Private

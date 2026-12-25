@@ -7,7 +7,7 @@ import {
   PanelHeader,
   PanelTitle,
 } from "@/components/panel";
-import { PROJECTS } from "@/features/portfolio/data/projects";
+import { PROJECTS, projectPagePath } from "@/features/portfolio/data/projects";
 import { pageMetadata } from "@/lib/site";
 import { SITE_CONTAINER } from "@/lib/layout";
 import { ArrowUpRight, ExternalLink, Github, Lock } from "lucide-react";
@@ -15,7 +15,7 @@ import { ArrowUpRight, ExternalLink, Github, Lock } from "lucide-react";
 export const metadata = pageMetadata({
   title: "Projects",
   description:
-    "Case studies of Jahangir Abbas projects, including ChaiBook LLM, Equilibrium AI, RAG Subtitle Search, Persona AI, and freelance client platforms.",
+    "Case studies of Jahangir Abbas projects, including TabFlow, ChaiBook LLM, Equilibrium AI, RAG Subtitle Search, Persona AI, and freelance client platforms.",
   path: "/projects",
 });
 
@@ -27,7 +27,7 @@ export default function ProjectsPage() {
           Projects Directory
         </h1>
         <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
-          Production applications, RAG pipelines, multi-LLM consensus engines, and freelance client platforms.
+          Production applications, Chrome extensions, RAG pipelines, multi-LLM consensus engines, and freelance client platforms.
         </p>
       </div>
 
@@ -72,10 +72,10 @@ export default function ProjectsPage() {
 
               <div className="mt-2 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-3 text-xs">
                 <Link
-                  href={`/projects/${project.id}`}
+                  href={projectPagePath(project)}
                   className="flex items-center gap-1 font-medium text-foreground hover:text-muted-foreground transition-colors"
                 >
-                  <span>View Full Architecture Case Study</span>
+                  <span>{project.pageLabel ?? "View Full Architecture Case Study"}</span>
                   <ArrowUpRight className="size-3.5" />
                 </Link>
 
@@ -109,7 +109,7 @@ export default function ProjectsPage() {
                       className="inline-flex items-center gap-1 border border-line px-2 py-1 font-medium text-foreground hover:bg-muted transition-colors"
                     >
                       <ExternalLink className="size-3.5" />
-                      <span>Live</span>
+                      <span>{project.liveLabel ?? "Live"}</span>
                     </a>
                   )}
                 </div>
