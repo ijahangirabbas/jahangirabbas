@@ -23,6 +23,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${SITE_URL}/tabflow`,
+      lastModified: new Date("2026-12-25"),
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
       url: `${SITE_URL}/architecture`,
       lastModified: new Date("2026-07-30"),
       changeFrequency: "monthly",
@@ -55,7 +61,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  const projectRoutes: MetadataRoute.Sitemap = PROJECTS.map((project) => ({
+  const projectRoutes: MetadataRoute.Sitemap = PROJECTS.filter(
+    (project) => !project.pagePath
+  ).map((project) => ({
     url: `${SITE_URL}/projects/${project.id}`,
     lastModified: new Date("2026-07-30"),
     changeFrequency: "monthly",

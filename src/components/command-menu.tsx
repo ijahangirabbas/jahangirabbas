@@ -20,7 +20,7 @@ import {
   Sparkles,
   Terminal,
 } from "lucide-react";
-import { PROJECTS } from "@/features/portfolio/data/projects";
+import { PROJECTS, projectPagePath } from "@/features/portfolio/data/projects";
 import { USER } from "@/features/portfolio/data/user";
 
 interface CommandMenuProps {
@@ -120,7 +120,7 @@ export function CommandMenu({ open, onOpenChange }: CommandMenuProps) {
               {PROJECTS.map((project) => (
                 <Command.Item
                   key={project.id}
-                  onSelect={() => runCommand(() => router.push(`/projects/${project.id}`))}
+                  onSelect={() => runCommand(() => router.push(projectPagePath(project)))}
                   className="flex cursor-pointer items-center justify-between rounded-lg px-2 py-2 text-foreground hover:bg-accent aria-selected:bg-accent"
                 >
                   <div className="flex items-center gap-2">

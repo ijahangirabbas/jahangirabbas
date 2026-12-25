@@ -30,6 +30,12 @@ I am a BS Information Technology student at the University of the Punjab with a 
 - **Dev Tools & Platforms**: Git & GitHub, Docker, OpenTelemetry, Vercel, Netlify, AWS S3
 
 ## Projects
+- **TabFlow** (Chrome Extension)
+  - Description: Free Chrome extension for keyboard-first MRU tab switching across windows. Alt+S jumps back to the previous tab; Alt+Shift+2 and Alt+Shift+3 jump to the 2nd and 3rd most recent tabs. Also includes saved workspaces, recovery snapshots, duplicate tab review, and 100% local-only privacy with no account required.
+  - Product page: https://www.jahangirabbas.com/tabflow
+  - Chrome Web Store: https://chromewebstore.google.com/detail/tabflow/mhibinnmahppiepmfobjjieomigpoobm
+  - Repository: https://github.com/ijahangirabbas/tabflow
+  - Privacy Policy: https://ijahangirabbas.github.io/tabflow/privacy.html
 - **ChaiBook LLM** (AI & RAG Systems)
   - Description: An AI-powered multi-tenant Retrieval-Augmented Generation platform designed to ingest and process content from multiple sources including PDFs, websites, YouTube transcripts, and text documents.
   - Architecture: S3 Upload → BullMQ Background Ingestion Worker → Text Extraction & Chunking → OpenAI Embedding Generation → Qdrant Vector Index → Cohere Re-ranker → LLM Streaming Response.
